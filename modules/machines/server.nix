@@ -3,10 +3,8 @@
     imports = [ 
       self.nixosModules.base
       self.nixosModules.tailscale
+      self.nixosModules.smart
     ];
-
-    boot.loader.systemd-boot.enable = true;
-    boot.loader.efi.canTouchEfiVariables = true;
 
     zramSwap = {
       enable = true;

@@ -48,7 +48,10 @@
   };
 
   flake.nixosModules.tailscale = { config, pkgs-unstable, ... }: {
-    imports = [ self.nixosModules.tailscale-proxy ];
+    imports = [ 
+      self.nixosModules.packages
+      self.nixosModules.tailscale-proxy 
+    ];
 
     networking.firewall = {
       enable = true;

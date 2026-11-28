@@ -1,7 +1,7 @@
 { self, ... }: {
 
   flake.nixosContainerConfigurations.devbox = { pkgs, ... }: {
-    imports = [ self.nixosModules.dev ];
+    imports = [ self.nixosModules.dev-pkgs ];
 
     nixpkgs.hostPlatform = "x86_64-linux";
 
