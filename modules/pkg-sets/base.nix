@@ -1,6 +1,8 @@
 { self, ... }: {
 
   flake.nixosModules.base-pkgs = { pkgs, pkgs-unstable, szpkgs, ... }: {
+    key = "shohamza/base-pkgs";
+
     imports = [ self.nixosModules.packages ];
 
     programs.neovim = {

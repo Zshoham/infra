@@ -9,7 +9,7 @@
     system = pkgs.stdenv.hostPlatform.system;
   in {
     # Same key everywhere this module is imported => the module system dedupes it.
-    key = "packages";
+    key = "shohamza/packages";
 
     _module.args = {
       pkgs-stable = pkgs;

@@ -4,7 +4,7 @@
     imports = [ 
       self.nixosModules.batHardware
       self.nixosModules.server
-      self.nixosModules.dev
+      self.nixosModules.dev-pkgs
       self.nixosModules.postgres
       self.nixosModules.rrr
       self.nixosModules.immich
