@@ -16,10 +16,10 @@
     networking.firewall.enable = true;
     services.openssh.enable = true;
   
-    services.journald.extraConfig = ''
-      SystemMaxUse=1G
-      MaxRetentionSec=2week
-    '';
+    services.journald.settings.Journal = {
+      SystemMaxUse = "1G";
+      MaxRetentionSec = "2week";
+    };
 
     virtualisation.podman.enable = true;
   };
