@@ -1,9 +1,11 @@
-{ self, ... }: {
+{ self, inputs, ... }: {
 
 
   flake.nixosModules.star = { pkgs, ... }: {
     imports = [
+      inputs.disko.nixosModules.disko
       self.nixosModules.starHardware
+      self.diskoConfigurations.star
       self.nixosModules.server
     ];
 
