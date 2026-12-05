@@ -19,6 +19,8 @@
       curl
       wget
       openssh
+      fd
+      ripgrep
     ]) ++ (with szpkgs; [
       git
       btop

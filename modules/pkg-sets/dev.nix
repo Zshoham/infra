@@ -17,9 +17,7 @@
       zip
       moreutils
       fish
-      fd
       jq
-      ripgrep
       lsd
     ]) ++ (with pkgs-unstable; [
       leaf-markdown-viewer
